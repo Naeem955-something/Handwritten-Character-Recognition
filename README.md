@@ -1,6 +1,3 @@
-Here’s a polished and GitHub-ready version of your README with better formatting, consistency, and clarity while keeping all your content intact:
-
----
 
 # Handwritten Character Recognition using Python
 
