@@ -120,11 +120,11 @@ The high accuracy makes this model suitable for real-world OCR applications.
 **Programming Languages & Libraries:**
 
 * Python
-* TensorFlow / Keras
+* TensorFlow 
 * NumPy
 * OpenCV
 * Pandas
-* Matplotlib / Seaborn
+* Matplotlib 
 
 **Tools:**
 
