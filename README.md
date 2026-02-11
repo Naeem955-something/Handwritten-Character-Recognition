@@ -175,8 +175,3 @@ python src/evaluate_model.py
 Dept. of Computer Science & Engineering
 United International University
 
----
-
-If you want, I can also create a **GitHub-friendly version with badges** (like Python version, license, repo size, etc.) which makes your README look much more professional and visually appealing.
-
-Do you want me to do that?
