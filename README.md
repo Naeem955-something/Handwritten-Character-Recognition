@@ -5,6 +5,14 @@ A Deep Learning Project using CNN & EMNIST Dataset
 
 ---
 
+## 🎬 Demo Video
+
+https://github.com/user-attachments/assets/3c7bcc25-90f9-4d20-856e-9287df9b3a42
+
+▶️ **[Download the full-quality video (MP4)](media/handwritten-character-recognition-demo.mp4)**
+
+---
+
 ## 📌 Table of Contents
 
 * [🎯 Project Overview](#-project-overview)
@@ -174,4 +182,3 @@ python src/evaluate_model.py
 **Mohammad Naeem Mollah**
 Dept. of Computer Science & Engineering
 United International University
-
